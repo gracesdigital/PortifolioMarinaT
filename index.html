@@ -9,13 +9,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&family=VT323&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
   <div class="desktop-noise" aria-hidden="true"></div>
   <header class="topbar">
     <a class="brand" href="#inicio" aria-label="Marina Tarantino, início">MT<span>.</span></a>
     <nav class="desktop-nav" aria-label="Navegação principal">
-      <a href="#sobre">sobre</a><a href="#ferramentas">programas</a><a href="#experiencia">experiência</a><a href="#projetos">projetos</a><a href="#contato">contato</a>
+      <a href="#sobre">sobre</a><a href="#experiencia">experiência</a><a href="#projetos">projetos</a><a href="#contato">contato</a>
     </nav>
     <button class="start-button" id="startButton">☷ MENU INICIAR</button>
   </header>
@@ -25,7 +26,7 @@
       <div class="hero-left">
         <div class="mini-window who-window">
           <div class="window-bar"><span>Quem sou eu?</span><span class="window-controls"><i>_</i><i>□</i><i>×</i></span></div>
-          <div class="who-content"><span class="pixel-face">☺</span><button class="retro-button" data-scroll="#sobre">Start <span>➜</span></button></div>
+          <div class="who-content"><span class="pixel-face"></span><button class="retro-button" data-scroll="#sobre">Start <span>➜</span></button></div>
         </div>
         <p class="eyebrow">BEM-VINDA(O) AO MEU UNIVERSO CRIATIVO</p>
         <h1>PORTFÓLIO<span class="title-star"></span></h1>
@@ -97,26 +98,234 @@
       </section>
 
       <section class="projects-section" id="projetos">
+        
+
         <div class="section-title"><span class="tiny-label">PASTA / MEUS TRABALHOS</span><h2>Projetos <em>em destaque</em></h2></div>
-        <div class="project-grid">
-          <!-- CAPAS: troque o caminho em data-image e no src da imagem de cada projeto. -->
-          <button class="project-card" data-project="logo" data-title="Projeto de logotipo" data-kind="image" data-image="assets/logo/01.jpeg">
-            <div class="project-art art-a"><img src="assets/logo/01.jpeg" alt="Capa do projeto de logotipo" onerror="this.style.display='none'"><span>01</span><strong>↗ ampliar</strong></div>
-            <small>IDENTIDADE VISUAL</small><h3>Logotipo</h3><p>Marca, conceito e identidade.</p>
-          </button>
-          <button class="project-card" data-project="avatar" data-title="Ícone / Foto de perfil" data-kind="image" data-image="assets/icon/01.jpeg">
-            <div class="project-art art-b"><img src="assets/icon/01.jpeg" alt="Capa do projeto de ícone e avatar" onerror="this.style.display='none'"><span>02</span><strong>↗ ampliar</strong></div>
-            <small>DESIGN GRÁFICO</small><h3>Ícon</h3><p>Criação de elementos visuais.</p>
-          </button>
-          <a class="project-card" href="#" data-project="game" data-title="Projeto de jogo" data-kind="link" data-image="assets/jogos/01.jpeg" data-url="https://gameneuro.netlify.app">
-            <div class="project-art art-c"><img src="assets/jogos/01.jpeg" alt="Capa do projeto de jogo" onerror="this.style.display='none'"><span>03</span><b>GAME<br>DESIGN</b><strong>↗ abrir projeto</strong></div>
-            <small>PROJETO DIGITAL</small><h3>Jogo</h3><p>Ideia e universo de jogo.</p>
-          </a>
-          <a class="project-card" href="#" data-project="app" data-title="Aplicativo" data-kind="link" data-image="assets/projeto-app.jpg" data-url="https://bicflex3.netlify.app">
-            <div class="project-art art-d"><img src="assets/projeto-app.jpg" alt="Capa do projeto de aplicativo" onerror="this.style.display='none'"><span>04</span><b>APP<br>DESIGN</b><strong>↗ abrir projeto</strong></div>
-            <small>PROJETO DIGITAL</small><h3>Aplicativo</h3><p>Conceito de experiência digital.</p>
-          </a>
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="identidade-visual">Identidade Visual</button>
+          <button class="filter-btn" data-filter="edicao-video">Edição de Vídeo</button>
+          <button class="filter-btn" data-filter="jogos">Jogos</button>
+          <button class="filter-btn" data-filter="aplicativos">Aplicativos</button>
+          <button class="filter-btn" data-filter="faculdade">Trabalhos da Faculdade</button>
+      </div>
+          
+          <div class="project-grid">
+
+    <!-- IDENTIDADE VISUAL -->
+    <button class="project-card"
+        data-project="logo"
+        data-category="identidade-visual"
+        data-title="Projeto de logotipo"
+        data-kind="image"
+        data-image="assets/logo/01.jpeg">
+
+        <div class="project-art art-a">
+            <img src="assets/logo/01.jpeg" alt="Logotipo"
+                 onerror="this.style.display='none'">
+            <span>01</span>
+            <strong>↗ ampliar</strong>
         </div>
+        <small>IDENTIDADE VISUAL</small>
+        <h3>Logo</h3>
+        <p>Para uma Fábrica de Massas.</p>
+    </button>
+
+    <button class="project-card"
+        data-project="logo"
+        data-category="identidade-visual"
+        data-title="Projeto de logotipo"
+        data-kind="image"
+        data-image="assets/logo/02.jpeg">
+
+        <div class="project-art art-a">
+            <img src="assets/logo/02.jpeg" alt="Logotipo"
+                 onerror="this.style.display='none'">
+            <span>02</span>
+            <strong>↗ ampliar</strong>
+        </div>
+        <small>IDENTIDADE VISUAL</small>
+        <h3>Logo</h3>
+        <p>Para uma Empresa de Tecnologia.</p>
+    </button>
+
+    <button class="project-card"
+        data-project="logo"
+        data-category="identidade-visual"
+        data-title="Projeto de logotipo"
+        data-kind="image"
+        data-image="assets/logo/03.jpeg">
+
+        <div class="project-art art-a">
+            <img src="assets/logo/03.jpeg" alt="Logotipo"
+                 onerror="this.style.display='none'">
+            <span>03</span>
+            <strong>↗ ampliar</strong>
+        </div>
+        <small>IDENTIDADE VISUAL</small>
+        <h3>Logo</h3>
+        <p>Para um Centro de Documetação.</p>
+    </button>
+
+    <button class="project-card"
+        data-project="logo"
+        data-category="identidade-visual"
+        data-title="Projeto de logotipo"
+        data-kind="image"
+        data-image="assets/logo/04.jpeg">
+
+        <div class="project-art art-a">
+            <img src="assets/logo/04.jpeg" alt="Logotipo"
+                 onerror="this.style.display='none'">
+            <span>04</span>
+            <strong>↗ ampliar</strong>
+        </div>
+        <small>IDENTIDADE VISUAL</small>
+        <h3>Logo</h3>
+        <p>Para uma Loja de Bolsas.</p>
+    </button>
+
+    <button class="project-card"
+        data-project="avatar"
+        data-category="identidade-visual"
+        data-title="Ícon / Foto de perfil"
+        data-kind="image"
+        data-image="assets/icon/01.jpeg">
+
+        <div class="project-art art-b">
+            <img src="assets/icon/01.jpeg" alt="Ícone"
+                 onerror="this.style.display='none'">
+            <span>05</span>
+            <strong>↗ ampliar</strong>
+        </div>
+        <small>IDENTIDADE VISUAL</small>
+        <h3>Ícon</h3>
+        <p>Criação de elementos visuais.</p>
+    </button>
+
+    <!-- JOGOS -->
+    <a class="project-card"
+        href="#"
+        data-project="game"
+        data-category="jogos"
+        data-title="Projeto de jogo"
+        data-kind="link"
+        data-image="assets/jogos/01.jpeg"
+        data-url="https://gameneuro.netlify.app">
+
+        <div class="project-art art-c">
+            <img src="assets/jogos/01.jpeg" alt="Jogo"
+                 onerror="this.style.display='none'">
+            <span>01</span>
+            <b>GAME<br>DESIGN</b>
+            <strong>↗ abrir projeto</strong>
+        </div>
+        <small>PROJETO DIGITAL</small>
+        <h3>Jogo</h3>
+        <p>Jogo de amigas.</p>
+    </a>
+
+    <!-- APLICATIVOS -->
+    <a class="project-card"
+        href="#"
+        data-project="app"
+        data-category="aplicativos"
+        data-title="Aplicativo"
+        data-kind="link"
+        data-image="assets/projeto-app.jpg"
+        data-url="https://bicflex3.netlify.app">
+
+        <div class="project-art art-d">
+            <img src="assets/projeto-app.jpg" alt="Aplicativo"
+                 onerror="this.style.display='none'">
+            <span>01</span>
+            <b>APP<br>DESIGN</b>
+            <strong>↗ abrir projeto</strong>
+        </div>
+        <small>PROJETO DIGITAL</small>
+        <h3>Aplicativo</h3>
+        <p>Conceito de experiência digital.</p>
+    </a>
+
+    <!-- MODELO PARA EDIÇÃO DE VÍDEO -->
+    <button class="project-card"
+        data-project="video01"
+        data-category="edicao-video"
+        data-title="Projeto de edição de vídeo"
+        data-kind="video"
+        data-src="assets/videos/video01.mp4"
+        data-image="assets/videos/TrilhaCapa.jpg">
+
+        <div class="project-art">
+            <img src="assets/videos/TrilhaCapa.jpg" alt="Capa do vídeo"
+                 onerror="this.style.display='none'">
+            <span>01</span>
+            <strong>▶ assistir vídeo</strong>
+        </div>
+        <small>EDIÇÃO DE VÍDEO</small>
+        <h3>Projeto audiovisual</h3>
+        <p>Edição e produção de conteúdo.</p>
+    </button>
+
+    <!-- MODELO PARA TRABALHOS DA FACULDADE -->
+    <!-- Duplique este card para adicionar outros PDFs. -->
+    <button class="project-card"
+        data-project="faculdade01"
+        data-category="faculdade"
+        data-title="Trabalho acadêmico"
+        data-kind="pdf"
+        data-src="assets/trabalho da faculdade/CarolBiazin.pdf"
+        data-image="assets/trabalho da faculdade/CarolBiazinCapa.jpeg">
+
+        <div class="project-art">
+            <img src="assets/trabalho da faculdade/CarolBiazinCapa.jpeg" alt="Capa do trabalho"
+                 onerror="this.style.display='none'">
+            <span>01</span>
+            <strong>↗ visualizar PDF</strong>
+        </div>
+        <small>TRABALHO ACADÊMICO</small>
+        <h3>Projeto da faculdade</h3>
+        <p>Trabalho desenvolvido na graduação.</p>
+    </button>
+
+    <button class="project-card"
+        data-project="faculdade02"
+        data-category="faculdade"
+        data-title="Trabalho acadêmico"
+        data-kind="pdf"
+        data-src="assets/trabalho da faculdade/InstitutoCaramelo.pdf"
+        data-image="assets/trabalho da faculdade/InstitutoCarameloCapa.jpeg">
+
+        <div class="project-art">
+            <img src="assets/trabalho da faculdade/InstitutoCarameloCapa.jpeg" alt="Capa do trabalho"
+                 onerror="this.style.display='none'">
+            <span>02</span>
+            <strong>↗ visualizar PDF</strong>
+        </div>
+        <small>TRABALHO ACADÊMICO</small>
+        <h3>Projeto da faculdade</h3>
+        <p>Trabalho desenvolvido na graduação.</p>
+    </button>
+
+    <button class="project-card"
+        data-project="faculdade03"
+        data-category="faculdade"
+        data-title="Trabalho acadêmico"
+        data-kind="image"
+        data-image="assets/trabalho da faculdade/NotRessaca.jpeg">
+
+        <div class="project-art">
+            <img src="assets/trabalho da faculdade/NotRessaca.jpeg" alt="Capa do trabalho"
+                 onerror="this.style.display='none'">
+            <span>03</span>
+            <strong>↗ ampliar</strong>
+        </div>
+        <small>TRABALHO ACADÊMICO</small>
+        <h3>Projeto da faculdade</h3>
+        <p>Trabalho desenvolvido na graduação.</p>
+    </button>
+
+</div>
       </section>
 
       <section class="window contact-window" id="contato">
@@ -125,10 +334,33 @@
           <p class="contact-question">Gostou do que viu?<br>Vamos criar alguma coisa juntos?</p>
           <div class="yes-no"><a class="retro-button yes-button" href="https://wa.me/5511997402006?text=Oi%2C%20Marina!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Yes</a><button class="retro-button no-button" id="noButton">No</button></div>
           <div class="contact-links">
-            <a href="mailto:SEUEMAIL@EMAIL.COM"><span>✉</span> SEUEMAIL@EMAIL.COM</a>
-            <a href="https://instagram.com/maatarantino" target="_blank" rel="noopener"><span class="instagram-icon">◎</span> @maatarantino</a>
-            <a href="https://instagram.com/digitalgraces" target="_blank" rel="noopener"><span>✦</span> @digitalgraces</a>
-            <a href="https://wa.me/5511997402006" target="_blank" rel="noopener"><span>☎</span> WhatsApp</a>
+            <a href="mailto:SEUEMAIL@EMAIL.COM">
+              <span class="contact-icon">
+                  <i class="fa-regular fa-envelope"></i>
+              </span>
+              SEUEMAIL@EMAIL.COM
+          </a>
+          
+          <a href="https://instagram.com/maatarantino" target="_blank" rel="noopener">
+              <span class="contact-icon instagram">
+                  <i class="fa-brands fa-instagram"></i>
+              </span>
+              @maatarantino
+          </a>
+          
+          <a href="https://instagram.com/digitalgraces" target="_blank" rel="noopener">
+              <span class="contact-icon instagram">
+                  <i class="fa-brands fa-instagram"></i>
+              </span>
+              @digitalgraces
+          </a>
+          
+          <a href="https://wa.me/5511997402006" target="_blank" rel="noopener">
+              <span class="contact-icon whatsapp">
+                  <i class="fa-brands fa-whatsapp"></i>
+              </span>
+              WhatsApp
+          </a>
           </div>
         </div>
       </section>
